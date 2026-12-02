@@ -49,6 +49,8 @@ rowPerc(table1)
 colPerc(table1)
 ```
 
+The numerical results demonstrate that 3% of male patients died compared to 1.4% of female patients. Additionally, males accounted for 64% of all deaths, while females accounted for 36%. These results suggest that male patients had a higher mortality rate than female patients.
+
 ## Inferential results 
 
 # Conclusions
