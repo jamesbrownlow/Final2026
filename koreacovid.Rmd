@@ -30,8 +30,15 @@ Research Question: - Is dying independent of sex?
 The purpose of this study is to determine whether there is an association between sex and mortality among COVID-19 patients in South Korea. The data were collected between January 1 and May 1, 2020. The two categorical variables of interest are sex and result. This study aims to determine whether dying is independent of sex.
 
 # Data Results
+The data will be analyzed using graphical, numerical,
+and inferential methods to determine whether an
+association exists between sex and mortality.
 
 ## Graphical results    
+```{r}
+barchartGC(~sex + result,data=kData)
+barchartGC(~sex + result,data=kData,type="percent")
+```
 
 ## Numerical results
 
