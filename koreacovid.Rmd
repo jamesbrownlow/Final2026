@@ -61,7 +61,8 @@ The numerical results demonstrate that 3% of male patients died compared to 1.4%
 chisq.test(table1)
 chisq.test(table1)$expected
 ```
-# Conclusions
-
 The chi-square test of independence produced a test statistic of approximately 10, with one degree of freedom and a p-value of 0.001. Since the p-value is less than the significance level of 0.05, we reject the null hypothesis. This demonstrates that there is a statistically significant association between sex and mortality among COVID-19 patients in the dataset. All expected frequencies are greater than five, satisfying the expected frequency requirement of the chi-square test. Assuming that the patient observations are independent, the chi-square test is appropriate for this research question.
 
+# Conclusions
+
+The purpose of this study was to determine whether mortality is independent of sex among COVID-19 patients in South Korea. The graphical and numerical results demonstrated that male patients had a higher mortality rate than female patients. The chi-square test confirmed that this association was statistically significant. Therefore, the results provide sufficient evidence to conclude that mortality and sex are not independent. However, this association does not establish causation, as other factors, such as age and preexisting health conditions, may also influence mortality.
