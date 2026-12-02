@@ -40,7 +40,14 @@ barchartGC(~sex + result,data=kData)
 barchartGC(~sex + result,data=kData,type="percent")
 ```
 
+The bar graphs demonstrate that the majority of both male and female patients survived. However, male patients had a higher proportion of deaths than female patients. This suggests that there may be an association between sex and mortality.
+
 ## Numerical results
+```{r}
+table1 <- xtabs(~sex + result, data=kData)
+rowPerc(table1)
+colPerc(table1)
+```
 
 ## Inferential results 
 
